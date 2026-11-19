@@ -2,13 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:dilema-rss:catalog</id>
   <title>Dilema Veche</title>
-  <updated>2026-11-12T17:59:22.840Z</updated>
+  <updated>2026-11-19T18:55:59.436Z</updated>
   <author><name>dilema-rss</name></author>
 
   <entry>
+    <title>Dilema Veche 2026-W47</title>
+    <id>urn:dilema-rss:2026-W47</id>
+    <updated>2026-11-19T18:56:00.178Z</updated>
+    <link rel="http://opds-spec.org/acquisition"
+          type="application/epub+zip"
+          href="dilema-2026-W47.epub"/>
+  </entry>
+  <entry>
     <title>Dilema Veche 2026-W46</title>
     <id>urn:dilema-rss:2026-W46</id>
-    <updated>2026-11-12T17:59:23.594Z</updated>
+    <updated>2026-11-19T18:49:36.177Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W46.epub"/>
@@ -16,7 +24,7 @@
   <entry>
     <title>Dilema Veche 2026-W45</title>
     <id>urn:dilema-rss:2026-W45</id>
-    <updated>2026-11-12T17:53:31.809Z</updated>
+    <updated>2026-11-19T18:49:36.176Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W45.epub"/>
@@ -24,7 +32,7 @@
   <entry>
     <title>Dilema Veche 2026-W44</title>
     <id>urn:dilema-rss:2026-W44</id>
-    <updated>2026-11-12T17:53:31.808Z</updated>
+    <updated>2026-11-19T18:49:36.175Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W44.epub"/>
@@ -32,7 +40,7 @@
   <entry>
     <title>Dilema Veche 2026-W43</title>
     <id>urn:dilema-rss:2026-W43</id>
-    <updated>2026-11-12T17:53:31.807Z</updated>
+    <updated>2026-11-19T18:49:36.174Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W43.epub"/>
@@ -40,7 +48,7 @@
   <entry>
     <title>Dilema Veche 2026-W42</title>
     <id>urn:dilema-rss:2026-W42</id>
-    <updated>2026-11-12T17:53:31.806Z</updated>
+    <updated>2026-11-19T18:49:36.173Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W42.epub"/>
@@ -48,7 +56,7 @@
   <entry>
     <title>Dilema Veche 2026-W41</title>
     <id>urn:dilema-rss:2026-W41</id>
-    <updated>2026-11-12T17:53:31.805Z</updated>
+    <updated>2026-11-19T18:49:36.172Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W41.epub"/>
@@ -56,7 +64,7 @@
   <entry>
     <title>Dilema Veche 2026-W40</title>
     <id>urn:dilema-rss:2026-W40</id>
-    <updated>2026-11-12T17:53:31.804Z</updated>
+    <updated>2026-11-19T18:49:36.171Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W40.epub"/>
@@ -64,7 +72,7 @@
   <entry>
     <title>Dilema Veche 2026-W39</title>
     <id>urn:dilema-rss:2026-W39</id>
-    <updated>2026-11-12T17:53:31.803Z</updated>
+    <updated>2026-11-19T18:49:36.170Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W39.epub"/>
@@ -72,7 +80,7 @@
   <entry>
     <title>Dilema Veche 2026-W38</title>
     <id>urn:dilema-rss:2026-W38</id>
-    <updated>2026-11-12T17:53:31.802Z</updated>
+    <updated>2026-11-19T18:49:36.169Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W38.epub"/>
@@ -80,7 +88,7 @@
   <entry>
     <title>Dilema Veche 2026-W37</title>
     <id>urn:dilema-rss:2026-W37</id>
-    <updated>2026-11-12T17:53:31.801Z</updated>
+    <updated>2026-11-19T18:49:36.168Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W37.epub"/>
@@ -88,7 +96,7 @@
   <entry>
     <title>Dilema Veche 2026-W36</title>
     <id>urn:dilema-rss:2026-W36</id>
-    <updated>2026-11-12T17:53:31.800Z</updated>
+    <updated>2026-11-19T18:49:36.167Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W36.epub"/>
@@ -96,7 +104,7 @@
   <entry>
     <title>Dilema Veche 2026-W35</title>
     <id>urn:dilema-rss:2026-W35</id>
-    <updated>2026-11-12T17:53:31.799Z</updated>
+    <updated>2026-11-19T18:49:36.166Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W35.epub"/>
@@ -104,7 +112,7 @@
   <entry>
     <title>Dilema Veche 2026-W34</title>
     <id>urn:dilema-rss:2026-W34</id>
-    <updated>2026-11-12T17:53:31.798Z</updated>
+    <updated>2026-11-19T18:49:36.165Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W34.epub"/>
@@ -112,7 +120,7 @@
   <entry>
     <title>Dilema Veche 2026-W33</title>
     <id>urn:dilema-rss:2026-W33</id>
-    <updated>2026-11-12T17:53:31.797Z</updated>
+    <updated>2026-11-19T18:49:36.164Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W33.epub"/>
@@ -120,7 +128,7 @@
   <entry>
     <title>Dilema Veche 2026-W32</title>
     <id>urn:dilema-rss:2026-W32</id>
-    <updated>2026-11-12T17:53:31.796Z</updated>
+    <updated>2026-11-19T18:49:36.163Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W32.epub"/>
@@ -128,7 +136,7 @@
   <entry>
     <title>Dilema Veche 2026-W31</title>
     <id>urn:dilema-rss:2026-W31</id>
-    <updated>2026-11-12T17:53:31.795Z</updated>
+    <updated>2026-11-19T18:49:36.162Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W31.epub"/>
@@ -136,7 +144,7 @@
   <entry>
     <title>Dilema Veche 2026-W30</title>
     <id>urn:dilema-rss:2026-W30</id>
-    <updated>2026-11-12T17:53:31.794Z</updated>
+    <updated>2026-11-19T18:49:36.161Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W30.epub"/>
@@ -144,7 +152,7 @@
   <entry>
     <title>Dilema Veche 2026-W29</title>
     <id>urn:dilema-rss:2026-W29</id>
-    <updated>2026-11-12T17:53:31.793Z</updated>
+    <updated>2026-11-19T18:49:36.160Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W29.epub"/>
@@ -152,7 +160,7 @@
   <entry>
     <title>Dilema Veche 2026-W28</title>
     <id>urn:dilema-rss:2026-W28</id>
-    <updated>2026-11-12T17:53:31.789Z</updated>
+    <updated>2026-11-19T18:49:36.156Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W28.epub"/>
@@ -160,7 +168,7 @@
   <entry>
     <title>Dilema Veche 2026-W27</title>
     <id>urn:dilema-rss:2026-W27</id>
-    <updated>2026-11-12T17:53:31.788Z</updated>
+    <updated>2026-11-19T18:49:36.156Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W27.epub"/>
@@ -168,7 +176,7 @@
   <entry>
     <title>Dilema Veche 2026-W26</title>
     <id>urn:dilema-rss:2026-W26</id>
-    <updated>2026-11-12T17:53:31.788Z</updated>
+    <updated>2026-11-19T18:49:36.155Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W26.epub"/>
@@ -176,7 +184,7 @@
   <entry>
     <title>Dilema Veche 2026-W25</title>
     <id>urn:dilema-rss:2026-W25</id>
-    <updated>2026-11-12T17:53:31.787Z</updated>
+    <updated>2026-11-19T18:49:36.154Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W25.epub"/>
@@ -184,7 +192,7 @@
   <entry>
     <title>Dilema Veche 2026-W24</title>
     <id>urn:dilema-rss:2026-W24</id>
-    <updated>2026-11-12T17:53:31.786Z</updated>
+    <updated>2026-11-19T18:49:36.153Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W24.epub"/>
@@ -192,7 +200,7 @@
   <entry>
     <title>Dilema Veche 2026-W23</title>
     <id>urn:dilema-rss:2026-W23</id>
-    <updated>2026-11-12T17:53:31.785Z</updated>
+    <updated>2026-11-19T18:49:36.152Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W23.epub"/>
@@ -200,7 +208,7 @@
   <entry>
     <title>Dilema Veche 2026-W22</title>
     <id>urn:dilema-rss:2026-W22</id>
-    <updated>2026-11-12T17:53:31.784Z</updated>
+    <updated>2026-11-19T18:49:36.151Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W22.epub"/>
@@ -208,7 +216,7 @@
   <entry>
     <title>Dilema Veche 2026-W21</title>
     <id>urn:dilema-rss:2026-W21</id>
-    <updated>2026-11-12T17:53:31.783Z</updated>
+    <updated>2026-11-19T18:49:36.150Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W21.epub"/>
@@ -216,7 +224,7 @@
   <entry>
     <title>Dilema Veche 2026-W20</title>
     <id>urn:dilema-rss:2026-W20</id>
-    <updated>2026-11-12T17:53:31.781Z</updated>
+    <updated>2026-11-19T18:49:36.149Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W20.epub"/>
@@ -224,7 +232,7 @@
   <entry>
     <title>Dilema Veche 2026-W19</title>
     <id>urn:dilema-rss:2026-W19</id>
-    <updated>2026-11-12T17:53:31.780Z</updated>
+    <updated>2026-11-19T18:49:36.148Z</updated>
     <link rel="http://opds-spec.org/acquisition"
           type="application/epub+zip"
           href="dilema-2026-W19.epub"/>
